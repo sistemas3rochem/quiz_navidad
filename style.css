@@ -33,9 +33,13 @@ h1{color:var(--snow);font-size:clamp(32px,5vw,52px)}
 #msg{margin:0;font-weight:700;flex:1 1 200px}
 .go{background:var(--red);color:#fff;border:0;border-radius:14px;padding:12px 24px}
 .go:hover{background:var(--deep)}
-#win{text-align:center}
-#win h2{font:400 clamp(30px,5vw,46px)/1.1 Chango,"Arial Black",sans-serif;color:var(--red);margin:8px 0}
-#win svg{width:min(230px,60%);overflow:visible}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+#lives{display:flex;gap:6px}
+#lives svg{width:26px;height:24px;fill:var(--red)}
+#lives .off{fill:#ecd3cc}
+#win,#lose{text-align:center}
+#win h2,#lose h2{font:400 clamp(30px,5vw,46px)/1.1 Chango,"Arial Black",sans-serif;color:var(--red);margin:8px 0}
+#win svg,#lose svg{width:min(230px,60%);overflow:visible}
 #lid{transform-box:fill-box;transform-origin:0 100%;animation:open .7s .2s both cubic-bezier(.3,1.5,.6,1)}
 #bits{animation:pop .7s .4s both ease-out;transform-origin:120px 130px}
 @keyframes open{from{transform:none}to{transform:translate(-14px,-26px) rotate(-20deg)}}

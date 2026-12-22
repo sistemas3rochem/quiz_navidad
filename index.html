@@ -21,10 +21,10 @@
 <g><path d="M282 440h70v48h-70z" fill="#ffc93c"/><path d="M332 440h20v48h-20z" fill="#e5a51d"/><path d="M308 440h14v48h-14z" fill="#12603f"/><path d="M276 430h82v14h-82z" fill="#12603f"/><path d="M315 430q-28-4-20-20t20 20q14-34 23-18t-23 18" fill="none" stroke="#12603f" stroke-width="6"/></g>
 </svg></div>
 <div class="play">
-<div class="head"><h1>Quiz de Navidad</h1><p>Responde bien 4 preguntas y ganas un premio.</p></div>
+<div class="head"><h1>Quiz de Navidad</h1><p>Responde bien 4 preguntas y ganas un premio. Si fallas 3, pierdes.</p></div>
 <div class="box">
 <section class="card" id="quiz">
-<div id="count"></div><h2 id="q" tabindex="-1"></h2><div id="opts"></div>
+<div class="top"><div id="count"></div><div id="lives" role="img"></div></div><h2 id="q" tabindex="-1"></h2><div id="opts"></div>
 <div class="foot"><p id="msg" aria-live="polite"></p><button class="go" id="next" hidden></button></div>
 </section>
 <section class="card" id="win" hidden>
@@ -32,6 +32,16 @@
 <path d="M50 120h140v100H50z" fill="#12603f"/><path d="M155 120h35v100h-35z" fill="#0c4a30"/><path d="M106 120h28v100h-28z" fill="#ffc93c"/>
 <g id="lid"><path d="M40 98h160v28H40z" fill="#1a7a52"/><path d="M106 98h28v28h-28z" fill="#e5a51d"/><path d="M120 98q-52-6-40-36t40 36q28-66 42-36t-42 36" fill="none" stroke="#ffc93c" stroke-width="11"/></g></svg>
 <h2 id="wt" tabindex="-1">¡Ganaste un premio!</h2><p id="sum"></p><button class="go" id="again">Jugar otra vez</button>
+</section>
+<section class="card" id="lose" hidden>
+<svg viewBox="0 0 240 220" aria-hidden="true"><ellipse cx="120" cy="204" rx="92" ry="13" fill="#f3c9c6"/>
+<path d="M74 122L34 92M46 101l-14 4M166 122l40 26M196 142l2 14" stroke="#6b3a22" stroke-width="6" stroke-linecap="round" fill="none"/>
+<circle cx="120" cy="152" r="54" fill="#fff" stroke="#e6c4bd" stroke-width="3"/><circle cx="120" cy="76" r="38" fill="#fff" stroke="#e6c4bd" stroke-width="3"/>
+<path d="M84 102q36 22 72 0v16q-36 20-72 0z" fill="#b3152b"/><path d="M134 116h18v36h-18z" fill="#8c0c20"/>
+<path d="M78 42h84v10H78zM92 6h56v38H92z" fill="#3a0a12"/><path d="M92 32h56v10H92z" fill="#ffc93c"/>
+<circle cx="106" cy="70" r="5" fill="#3a0a12"/><circle cx="136" cy="70" r="5" fill="#3a0a12"/><path d="M120 76l28 7-28 5z" fill="#f08a24"/><path d="M106 101q14-13 28 0" fill="none" stroke="#3a0a12" stroke-width="4" stroke-linecap="round"/><path d="M103 79q-6 9 0 11q6-2 0-11" fill="#6db7e0"/>
+<circle cx="112" cy="146" r="4" fill="#3a0a12"/><circle cx="112" cy="168" r="4" fill="#3a0a12"/></svg>
+<h2 id="lt" tabindex="-1">¡Oh, no! Perdiste</h2><p id="lsum"></p><button class="go" id="retry">Intentar otra vez</button>
 </section></div></div>
 </main>
 <script src="script.js"></script>
