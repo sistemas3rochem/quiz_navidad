@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quiz de Navidad</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chango&family=Nunito:wght@500;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg class="flakes" id="flakes" aria-hidden="true"></svg>
+<svg class="ground" viewBox="0 0 1200 240" preserveAspectRatio="none" aria-hidden="true">
+<path d="M0 90Q300 0 640 80T1200 40V240H0Z" fill="#f3c9c6"/><path d="M0 150Q260 70 560 130T1200 110V240H0Z" fill="#fff8f2"/></svg>
+<main id="app">
+<div class="tree">
+<svg viewBox="0 0 400 520" role="img" aria-label="Árbol de Navidad con cuatro esferas que se encienden con cada acierto">
+<ellipse cx="205" cy="484" rx="170" ry="18" fill="#e9b9b6"/>
+<path d="M178 420h44v62h-44z" fill="#6b3a22"/><path d="M202 420h20v62h-20z" fill="#4d2716"/>
+<g id="layers"></g>
+<path class="star" d="M200 14l13 27 30 4-22 21 5 30-26-14-26 14 5-30-22-21 30-4z"/>
+<g id="balls"></g>
+<g><path d="M36 424h82v62H36z" fill="#fff8f2"/><path d="M94 424h24v62H94z" fill="#ecd3cc"/><path d="M68 424h16v62H68z" fill="#e0384f"/><path d="M30 412h94v18H30z" fill="#e0384f"/><path d="M76 412q-32-6-24-24t24 24q16-40 26-22t-26 22" fill="none" stroke="#e0384f" stroke-width="7"/></g>
+<g><path d="M282 440h70v48h-70z" fill="#ffc93c"/><path d="M332 440h20v48h-20z" fill="#e5a51d"/><path d="M308 440h14v48h-14z" fill="#12603f"/><path d="M276 430h82v14h-82z" fill="#12603f"/><path d="M315 430q-28-4-20-20t20 20q14-34 23-18t-23 18" fill="none" stroke="#12603f" stroke-width="6"/></g>
+</svg></div>
+<div class="play">
+<div class="head"><h1>Quiz de Navidad</h1><p>Responde bien 4 preguntas y ganas un premio.</p></div>
+<div class="box">
+<section class="card" id="quiz">
+<div id="count"></div><h2 id="q" tabindex="-1"></h2><div id="opts"></div>
+<div class="foot"><p id="msg" aria-live="polite"></p><button class="go" id="next" hidden></button></div>
+</section>
+<section class="card" id="win" hidden>
+<svg viewBox="0 0 240 230" aria-hidden="true"><g id="bits"></g>
+<path d="M50 120h140v100H50z" fill="#12603f"/><path d="M155 120h35v100h-35z" fill="#0c4a30"/><path d="M106 120h28v100h-28z" fill="#ffc93c"/>
+<g id="lid"><path d="M40 98h160v28H40z" fill="#1a7a52"/><path d="M106 98h28v28h-28z" fill="#e5a51d"/><path d="M120 98q-52-6-40-36t40 36q28-66 42-36t-42 36" fill="none" stroke="#ffc93c" stroke-width="11"/></g></svg>
+<h2 id="wt" tabindex="-1">¡Ganaste un premio!</h2><p id="sum"></p><button class="go" id="again">Jugar otra vez</button>
+</section></div></div>
+</main>
+<script src="script.js"></script>
+</body></html>
