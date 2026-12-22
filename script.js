@@ -51,7 +51,7 @@ const Q=[
 ["¿De qué país es el postre «bûche de Noël», o tronco de Navidad?","Francia","Alemania","Portugal","Grecia"],
 ["¿Qué comida rápida es popular en Navidad en Japón?","Pollo frito","Pizza","Tacos","Hot dogs"]
 ];
-const META=4,VIDAS=3,$=i=>document.getElementById(i);
+const META=10,VIDAS=3,$=i=>document.getElementById(i);
 const mix=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 let s;
 
